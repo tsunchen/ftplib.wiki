@@ -1,5 +1,12 @@
 Welcome to the ftplib wiki!
 
+[2017-07-07]:
+实验目的
+命令行参数方式的实现
+1. # cmd type:
+2. # ftpemers.py emergency send path and unique file 
+3. # import argparse
+
 [2017-07-05]:
 实验目的：
 1. 条件服务端的权限，服务端在决定文件夹框架后，chown对于ftp用户；
